@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trouwfeest – 17 oktober 2026</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --blue: #0f4a75;
+  --pink: #f2c6d3;
+  --pink-soft: #f7dbe3;
+  --box-bg: #faf7f3;
+  --text-dark: #2a2a2a;
+  --gold: #c9a45c;
+  --gold-soft: rgba(201,164,92,0.45);
+}
+
+/* ALGEMEEN */
+body {
+  margin: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: var(--blue);
+  color: var(--text-dark);
+}
+
+/* HEADER */
+header {
+  position: relative;
+  background: url('20250821_204526.jpg') center/cover no-repeat fixed;
+  padding: 180px 20px 160px;
+  text-align: center;
+  color: var(--pink);
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(15,74,117,0.55),
+    rgba(15,74,117,0.75)
+  );
+  z-index: 1;
+}
+
+header * {
+  position: relative;
+  z-index: 2;
+}
+
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4.6rem;
+  letter-spacing: 4px;
+  margin-bottom: 14px;
+  text-shadow: 0 6px 18px rgba(0,0,0,0.45);
+}
+
+header .date {
+  font-size: 1.3rem;
+  letter-spacing: 3px;
+  color: var(--pink-soft);
+}
+
+header .invite {
+  margin-top: 26px;
+  font-style: italic;
+  color: #ffffff;
+  line-height: 1.6;
+}
+  header {
+  margin-bottom: 120px;
+}
+
+
+#countdown {
+  margin-top: 35px;
+  font-style: italic;
+  color: white;
+}
+
+/* CONTENT */
+section {
+  max-width: 900px;
+  margin: -80px auto 24px;
+  padding: 0 20px;
+}
+
+h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: var(--blue);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+h3 {
+  font-family: 'Playfair Display', serif;
+  color: #6b4f3f;
+}
+
+.info-box {
+  background: linear-gradient(180deg, var(--pink-soft), var(--box-bg));
+  padding: 36px 36px 36px 42px; /* extra ruimte links */
+  border-radius: 14px;
+  box-shadow: 0 14px 35px rgba(0,0,0,0.14);
+  margin-bottom: 55px;
+
+  border-left: 6px solid var(--gold);
+  position: relative;
+}
+.info-box::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: 0;
+  height: 45px;
+  width: 6px;
+  background: var(--gold);
+  border-radius: 0 4px 4px 0;
+}
+.info-box h2 {
+  margin-top: -8px;
+  position: relative;
+  left: -4px;
+}
+
+
+/* INSCHRIJVEN */
+.inschrijf-tekst p {
+  text-align: center;
+}
+
+.inschrijf-link {
+  color: #6b4f3f;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+
+  /* Optie 1 – zachte “ademhaling” */
+  animation: softPulse 4.5s ease-in-out infinite;
+}
+
+/* Optie 2 – zachte gouden gloed bij hover */
+.inschrijf-link:hover {
+  box-shadow: 0 0 0 6px rgba(215, 183, 125, 0.35);
+  border-radius: 10px;
+  transition: box-shadow 0.4s ease;
+}
+
+/* Animatie definitie */
+@keyframes softPulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+}
+
+.inschrijf-link span {
+  text-decoration: underline;
+}
+
+/* GIFT */
+.gift-box {
+  background: linear-gradient(180deg, var(--pink-soft), var(--box-bg));
+}
+
+.gift-intro {
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 35px;
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.gift-part {
+  position: relative;
+  padding: 35px;
+  border-radius: 16px;
+  color: white;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(0,0,0,0.25);
+}
+
+.gift-part::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(15,74,117,0.55);
+}
+
+.gift-part * {
+  position: relative;
+  z-index: 2;
+}
+
+.gift-part.london {
+  background: url('london.png') center/cover no-repeat;
+}
+
+.gift-part.sun {
+  background: url('sun.png') center/cover no-repeat;
+}
+.gift-part h3 {
+  color: #f7dbe3;
+  text-shadow: 0 2px 10px rgba(0,0,0,0.55);
+}
+
+.gift-part p {
+  text-shadow: 0 1px 6px rgba(0,0,0,0.45);
+}
+.gift-part {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.gift-part:hover {
+  transform: translateY(-8px) scale(1.015);
+  box-shadow: 0 28px 55px rgba(0,0,0,0.35);
+}
+
+/* BANK */
+.bankrekening {
+  margin-top: 20px;
+  padding: 14px 20px;
+  display: inline-block;
+  background: var(--pink-soft);
+  border-radius: 10px;
+  cursor: pointer;
+  font-style: italic;
+}
+
+.bankrekening.fade-in {
+  animation: fadeIn .9s ease forwards;
+  cursor: default;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* SLIDESHOW */
+.slideshow {
+  position: relative;
+  width: 100%;
+  height: 520px;
+  margin-top: 25px;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #efe9e1;
+  box-shadow: 0 14px 35px rgba(0,0,0,0.15);
+}
+
+.slideshow img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: opacity 1s ease-in-out;
+}
+
+/* MAPS */
+iframe {
+  width: 100%;
+  border: none;
+  border-radius: 12px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 22px 40px;
+  background: var(--blue);
+  color: var(--pink-soft);
+}
+footer {
+  padding-top: 20px;
+}
+
+/* MOBIEL */
+@media (max-width: 768px) {
+  header h1 { font-size: 3.2rem; }
+  .gift-grid { grid-template-columns: 1fr; }
+  .slideshow { height: 300px; }
+}
+  .after-wedding {
+  text-align: center;
+}
+
+.after-intro {
+  font-style: italic;
+  margin-bottom: 26px;
+}
+
+.after-placeholder {
+  padding: 38px 20px;
+  border-radius: 14px;
+  border: 2px dashed var(--gold-soft);
+  color: #6b4f3f;
+  font-size: 1.05rem;
+  letter-spacing: 1px;
+  background: rgba(255,255,255,0.6);
+  text-align: center;
+}
+
+.after-note {
+  margin-top: 22px;
+  font-size: 0.95rem;
+  color: #6b4f3f;
+}
+.after-wedding {
+  text-align: center;
+}
+
+/* Locked state */
+.after-locked {
+  padding: 40px 20px;
+  border-radius: 14px;
+  border: 2px dashed var(--gold-soft);
+  background: rgba(255,255,255,0.6);
+  animation: softFade 1.2s ease;
+}
+
+.lock-icon {
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+
+.after-locked .after-intro {
+  font-style: italic;
+  color: #6b4f3f;
+}
+
+/* Unlocked state */
+.after-unlocked {
+  display: none;
+  animation: unlockFade 1.4s ease forwards;
+}
+
+/* Animaties */
+@keyframes unlockFade {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes softFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.after-countdown {
+  margin-top: 22px;
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #6b4f3f;
+  letter-spacing: 0.5px;
+}
+.unlock-animate {
+  animation: unlockGlow 1.4s ease forwards;
+}
+
+@keyframes unlockGlow {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+    box-shadow: 0 0 0 rgba(201,164,92,0);
+  }
+  60% {
+    opacity: 1;
+    box-shadow: 0 0 25px rgba(201,164,92,0.45);
+  }
+  100% {
+    transform: translateY(0);
+    box-shadow: 0 14px 35px rgba(0,0,0,0.14);
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Jordina & Joris</h1>
+  <div class="date">17 · 10 · 26</div>
+  <div class="invite">
+    Arthur, Jinthe, Sitske & Lieze<br>
+    nodigen jullie met veel liefde uit
+  </div>
+  <div id="countdown"></div>
+</header>
+
+<section>
+
+<div class="info-box">
+  <h2>De grote dag</h2>
+  <p><strong>Burgerlijke trouw</strong><br>Gemeentehuis Borgerhout – Moorkensplein</p>
+  <p><strong>Avondfeest</strong><br>20u – ’t Oud Damstation</p>
+</div>
+
+<div class="info-box">
+  <h2>Inschrijven</h2>
+  <div class="inschrijf-tekst">
+    <p>Graag voor <strong>12 september 2026</strong> laten weten of je aanwezig bent!</p>
+    <p style="font-style:italic;">Laat je ook even iets weten als je niet aanwezig kan zijn.</p>
+  </div>
+  <p style="text-align:center; margin-top:18px;">
+    <a href="https://forms.office.com/e/i4F9kp2pxm" target="_blank" class="inschrijf-link">
+      👉 <span>Klik hier om je in te schrijven</span>
+    </a>
+  </p>
+</div>
+
+<div class="info-box gift-box">
+  <h2>Cadeau-idee</h2>
+
+  <p class="gift-intro">
+    💛 Jullie aanwezigheid is voor ons het allermooiste cadeau 💛<br>
+    Wie ons toch graag iets extra’s schenkt, kan mee onze huwelijksreis mogelijk maken.
+  </p>
+
+  <div class="gift-grid">
+    <div class="gift-part london">
+      <h3>🎄 Londen in kerstsfeer</h3>
+      <p>Christmas shopping, lichtjes en winterse gezelligheid.</p>
+    </div>
+
+    <div class="gift-part sun">
+      <h3>☀️ Zon & rust</h3>
+      <p>Ontspannen, vertragen en vooral… niets moeten.</p>
+    </div>
+  </div>
+
+  <div style="margin-top:30px; text-align:center;">
+    <p>
+      We voorzien een <strong>enveloppendoos</strong> op het avondfeest.  
+      Wie liever overschrijft, kan dat uiteraard ook.
+    </p>
+
+    <p class="bankrekening" onclick="toonRekening()">
+      🔒 Klik om rekeningnummer te bekijken
+    </p>
+  </div>
+</div>
+
+
+
+<div class="info-box">
+  <h2>Locatie & parkeren</h2>
+
+  <h3>Gemeentehuis Borgerhout</h3>
+  <iframe src="https://www.google.com/maps?q=Gemeentehuis+Borgerhout+Moorkensplein&output=embed" height="320"></iframe>
+
+  <h3 style="margin-top:30px;">’t Oud Damstation</h3>
+  <iframe src="https://www.google.com/maps?q=Oud+Damstation+Antwerpen&output=embed" height="320"></iframe>
+</div>
+
+<div class="info-box">
+  <h2>Herinneringen door de jaren heen</h2>
+  <div class="slideshow">
+    <img id="slideshowImage" src="foto1.jpg" alt="Herinneringen">
+  </div>
+</div>
+<div class="info-box after-wedding">
+  <h2>Na het ja-woord</h2>
+
+  <!-- LOCKED CONTENT -->
+<div id="afterLocked" class="after-locked">
+  <div class="lock-icon">🔒</div>
+
+  <p class="after-intro">
+    <em>Onze dag beleefd, vastgelegd en gekoesterd</em><br>
+    <em>Na het trouwfeest delen we hier met veel liefde enkele herinneringen</em>
+  </p>
+
+  <p id="afterCountdown" class="after-countdown">
+    Nog <strong>—</strong> dagen gesloten
+  </p>
+</div>
+
+
+  <!-- UNLOCKED CONTENT -->
+  <div id="afterUnlocked" class="after-unlocked">
+
+  <!-- FALLBACK -->
+  <div id="afterFallback" class="after-placeholder">
+    ✨ Onze herinneringen worden momenteel met zorg uitgekozen.<br>
+    Binnenkort delen we ze hier met veel liefde 💛
+  </div>
+
+  <!-- SLIDESHOW -->
+  <div id="afterSlideshow" class="slideshow" style="display:none;">
+    <img id="afterSlideshowImage" src="after1.jpg" alt="After wedding">
+  </div>
+
+</div>
+
+</div>
+
+
+</section>
+
+<footer>
+  Met liefde gemaakt voor ons trouwfeest 💗
+</footer>
+
+<script>
+function toonRekening() {
+  const el = document.querySelector('.bankrekening');
+  el.innerHTML = "💗 BE82 0359 7469 7568";
+  el.classList.add("fade-in");
+  el.onclick = null;
+}
+
+// Countdown
+const weddingDate = new Date("2026-10-17").getTime();
+const countdown = document.getElementById("countdown");
+
+setInterval(() => {
+  const now = new Date().getTime();
+  const days = Math.floor((weddingDate - now) / (1000*60*60*24));
+  countdown.innerHTML = days > 0 ? `${days} dagen te gaan` : "Vandaag vieren we de liefde 💗";
+}, 1000);
+
+// Slideshow
+const slideshowImages = [];
+for (let i = 1; i <= 99; i++) slideshowImages.push(`foto${i}.jpg`);
+
+let currentSlide = 0;
+const slideshowEl = document.getElementById("slideshowImage");
+
+setInterval(() => {
+  slideshowEl.style.opacity = 0;
+  setTimeout(() => {
+    currentSlide = (currentSlide + 1) % slideshowImages.length;
+    slideshowEl.src = slideshowImages[currentSlide];
+    slideshowEl.style.opacity = 1;
+  }, 600);
+}, 3500);
+</script>
+<script>
+
+// AFTER WEDDING LOCK + LIVE COUNTDOWN
+const unlockDate = new Date("2026-10-17T00:00:00").getTime();
+
+const locked = document.getElementById("afterLocked");
+const unlocked = document.getElementById("afterUnlocked");
+const countdownEl = document.getElementById("afterCountdown");
+
+function updateAfterCountdown() {
+  const now = new Date().getTime();
+  const diff = unlockDate - now;
+
+  if (diff <= 0) {
+    locked.style.display = "none";
+    unlocked.style.display = "block";
+    unlocked.classList.add("unlock-animate");
+    return;
+  }
+
+  const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((diff / (1000 * 60)) % 60);
+  const seconds = Math.floor((diff / 1000) % 60);
+
+  countdownEl.innerHTML = `
+    Nog <strong>${days}</strong> dagen ·
+    ${hours}u ${minutes}m ${seconds}s gesloten
+  `;
+}
+
+updateAfterCountdown();
+setInterval(updateAfterCountdown, 1000);
+// AFTER WEDDING SLIDESHOW
+const afterImages = [];
+for (let i = 1; i <= 50; i++) afterImages.push(`after${i}.jpg`);
+
+let afterIndex = 0;
+const afterImg = document.getElementById("afterSlideshowImage");
+
+setInterval(() => {
+  if (!afterImg || unlocked.style.display !== "block") return;
+
+  afterImg.style.opacity = 0;
+  setTimeout(() => {
+    afterIndex = (afterIndex + 1) % afterImages.length;
+    afterImg.src = afterImages[afterIndex];
+    afterImg.style.opacity = 1;
+  }, 600);
+}, 3600);
+  
+  // AFTER WEDDING – FALLBACK CHECK
+const afterSlideshow = document.getElementById("afterSlideshow");
+const afterFallback = document.getElementById("afterFallback");
+
+function checkAfterImages() {
+  const testImg = new Image();
+  testImg.src = "after1.jpg";
+
+  testImg.onload = () => {
+    afterFallback.style.display = "none";
+    afterSlideshow.style.display = "block";
+  };
+
+  testImg.onerror = () => {
+    afterFallback.style.display = "block";
+    afterSlideshow.style.display = "none";
+  };
+}
+
+checkAfterImages();
+
+</script>
+
+</body>
+</html>
